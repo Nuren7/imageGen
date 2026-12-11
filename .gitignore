@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # ==========================================
 # ENVIRONMENT & SECRETS
 # ==========================================
@@ -96,10 +95,8 @@ coverage/
 .DS_Store
 Thumbs.db
 Desktop.ini
-=======
 .env
 
 .env
 
 .env
->>>>>>> e3ac01dfaff7aad79df5656aaf73774668bbf5de
