@@ -4,7 +4,7 @@ from io import BytesIO
 import httpx
 from PIL import Image
 
-from config import CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN
+from config import CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN  # pyright: ignore[reportAttributeAccessIssue]
 
 MODEL_ID = "@cf/black-forest-labs/flux-2-klein-9b"
 CLOUDFLARE_API_URL = (

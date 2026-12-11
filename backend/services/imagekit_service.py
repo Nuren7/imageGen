@@ -6,7 +6,7 @@ imagekit = ImageKit(private_key=IMAGEKIT_PRIVATE_KEY)
 
 
 def upload_file(
-    file_bytes: bytes, file_name: str, folder: str, content_type: str = "image/png"
+    file_bytes: bytes, file_name: str, folder_path: str, content_type: str = "image/png"
 ) -> str:
     """
     Upload file to imagekit and return CDN URL
@@ -15,7 +15,7 @@ def upload_file(
     result = imagekit.files.upload(
         file=(file_name, file_bytes, content_type),
         file_name=file_name,
-        folder=folder,
+        folder=folder_path,
         is_private_file=False,
         use_unique_file_name=True,
     )
